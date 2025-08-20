@@ -5,7 +5,7 @@ import math
 # 1
 def string_length(s):
     return len(s)
-print(string_length("hello world"))
+print("Bài 1:", string_length("hello world"))
 
 # 2
 def char_frequency(s):
